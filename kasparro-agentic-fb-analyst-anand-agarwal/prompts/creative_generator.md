@@ -1,0 +1,1 @@
+Creative Generator: Given low-CTR creative messages, propose 3-5 alternative headlines, hooks, and CTAs per creative. Use existing messaging as context and avoid radical departures.

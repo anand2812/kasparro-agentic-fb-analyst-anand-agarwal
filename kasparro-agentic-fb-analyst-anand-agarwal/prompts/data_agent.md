@@ -1,0 +1,1 @@
+Data Agent: Receive short instruction and a small aggregated summary (not raw CSV). Return summary object with totals and time-series aggregates.

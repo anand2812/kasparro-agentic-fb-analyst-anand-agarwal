@@ -1,0 +1,3033 @@
+{
+  "summary": {
+    "total": {
+      "spend": 2105579.9000000004,
+      "impressions": 1190236513.0,
+      "clicks": 15071264.0,
+      "revenue": 12265700.719999999
+    },
+    "recent_window_days": 14,
+    "recent": {
+      "spend": 330592.59,
+      "impressions": 185257802,
+      "clicks": 2234543,
+      "revenue": 1775559.7599999998,
+      "roas": 5.370839558140125,
+      "ctr": 0.012061802395777102
+    },
+    "prior": {
+      "spend": 1774987.31,
+      "impressions": 1004978711,
+      "clicks": 12836721,
+      "revenue": 10490140.959999999,
+      "roas": 5.909980821214997,
+      "ctr": 0.012773127290653623
+    },
+    "by_campaign": [
+      {
+        "campaign_name": " OMEN  Cotton  Classics",
+        "spend": 200.7,
+        "impressions": 181730,
+        "clicks": 1862.0,
+        "revenue": 1974.87
+      },
+      {
+        "campaign_name": " OMEN COTTON CLASSICS",
+        "spend": 394.93,
+        "impressions": 22171,
+        "clicks": 168.0,
+        "revenue": 127.29
+      },
+      {
+        "campaign_name": " en Premium Modal",
+        "spend": 730.44,
+        "impressions": 406432,
+        "clicks": 5858.0,
+        "revenue": 3403.89
+      },
+      {
+        "campaign_name": " omen Summer Invisible",
+        "spend": 406.35,
+        "impressions": 108020,
+        "clicks": 1381.0,
+        "revenue": 717.99
+      },
+      {
+        "campaign_name": "-EN Signature Soft",
+        "spend": 285.83,
+        "impressions": 472257,
+        "clicks": 7141.0,
+        "revenue": 1089.87
+      },
+      {
+        "campaign_name": "-omen summer invisible",
+        "spend": 340.62,
+        "impressions": 484962,
+        "clicks": 8414.0,
+        "revenue": 7957.32
+      },
+      {
+        "campaign_name": "-omen-Studio Sports",
+        "spend": 149.07,
+        "impressions": 282750,
+        "clicks": 2704.0,
+        "revenue": 4395.38
+      },
+      {
+        "campaign_name": "-omen_|_Studio_Sports",
+        "spend": 135.68,
+        "impressions": 369667,
+        "clicks": 4228.0,
+        "revenue": 3562.84
+      },
+      {
+        "campaign_name": "M-n Bold Colors Drop",
+        "spend": 929.05,
+        "impressions": 303822,
+        "clicks": 2317.0,
+        "revenue": 656.44
+      },
+      {
+        "campaign_name": "ME  Signature Soft",
+        "spend": 560.52,
+        "impressions": 157611,
+        "clicks": 3235.0,
+        "revenue": 1016.27
+      },
+      {
+        "campaign_name": "ME- PREMIUM MODAL",
+        "spend": 444.45,
+        "impressions": 92535,
+        "clicks": 1084.0,
+        "revenue": 637.02
+      },
+      {
+        "campaign_name": "MEN  Si-nature  Soft",
+        "spend": 979.15,
+        "impressions": 237891,
+        "clicks": 4443.0,
+        "revenue": 955.35
+      },
+      {
+        "campaign_name": "MEN  Signature  Soft",
+        "spend": 28247.21,
+        "impressions": 15539622,
+        "clicks": 210962.0,
+        "revenue": 42118.23
+      },
+      {
+        "campaign_name": "MEN  Signture  Soft",
+        "spend": 448.31,
+        "impressions": 285644,
+        "clicks": 1575.0,
+        "revenue": 145.75
+      },
+      {
+        "campaign_name": "MEN -ignature Soft",
+        "spend": 1435.17,
+        "impressions": 511435,
+        "clicks": 6972.0,
+        "revenue": 1139.82
+      },
+      {
+        "campaign_name": "MEN B LD COLORS DROP",
+        "spend": 89.03,
+        "impressions": 42524,
+        "clicks": 381.0,
+        "revenue": 124.32
+      },
+      {
+        "campaign_name": "MEN BLD COLORS DROP",
+        "spend": 248.65,
+        "impressions": 40658,
+        "clicks": 411.0,
+        "revenue": 99.83
+      },
+      {
+        "campaign_name": "MEN BOL COLORS DROP",
+        "spend": 388.09,
+        "impressions": 122505,
+        "clicks": 554.0,
+        "revenue": 215.12
+      },
+      {
+        "campaign_name": "MEN BOLD  OLORS DROP",
+        "spend": 728.66,
+        "impressions": 223404,
+        "clicks": 1367.0,
+        "revenue": 296.66
+      },
+      {
+        "campaign_name": "MEN BOLD COL RS DROP",
+        "spend": 656.16,
+        "impressions": 166452,
+        "clicks": 896.0,
+        "revenue": 181.87
+      },
+      {
+        "campaign_name": "MEN BOLD COLORS DROP",
+        "spend": 29930.05,
+        "impressions": 16229885,
+        "clicks": 143262.0,
+        "revenue": 50150.72
+      },
+      {
+        "campaign_name": "MEN COMF RTMAX LAUNCH",
+        "spend": 433.8,
+        "impressions": 79419,
+        "clicks": 1290.0,
+        "revenue": 1624.25
+      },
+      {
+        "campaign_name": "MEN COMFORTMA LAUNCH",
+        "spend": 784.31,
+        "impressions": 43599,
+        "clicks": 416.0,
+        "revenue": 173.0
+      },
+      {
+        "campaign_name": "MEN COMFORTMAX  AUNCH",
+        "spend": 536.17,
+        "impressions": 484047,
+        "clicks": 8458.0,
+        "revenue": 5122.63
+      },
+      {
+        "campaign_name": "MEN COMFORTMAX LAUNCH",
+        "spend": 20409.76,
+        "impressions": 9916109,
+        "clicks": 160174.0,
+        "revenue": 128722.78
+      },
+      {
+        "campaign_name": "MEN PREM-UM MODAL",
+        "spend": 470.42,
+        "impressions": 478089,
+        "clicks": 7016.0,
+        "revenue": 9225.27
+      },
+      {
+        "campaign_name": "MEN PREMIUM -ODAL",
+        "spend": 69.39,
+        "impressions": 381178,
+        "clicks": 5003.0,
+        "revenue": 6198.46
+      },
+      {
+        "campaign_name": "MEN PREMIUM MOD-L",
+        "spend": 668.65,
+        "impressions": 67126,
+        "clicks": 383.0,
+        "revenue": 226.24
+      },
+      {
+        "campaign_name": "MEN PREMIUM MODAL",
+        "spend": 22443.82,
+        "impressions": 15730131,
+        "clicks": 167180.0,
+        "revenue": 148022.97
+      },
+      {
+        "campaign_name": "MEN SIGATURE SOFT",
+        "spend": 263.7,
+        "impressions": 25797,
+        "clicks": 421.0,
+        "revenue": 95.63
+      },
+      {
+        "campaign_name": "MEN SIGNATUR  SOFT",
+        "spend": 259.51,
+        "impressions": 186194,
+        "clicks": 2733.0,
+        "revenue": 426.16
+      },
+      {
+        "campaign_name": "MEN SIGNATURE S-FT",
+        "spend": 689.37,
+        "impressions": 320385,
+        "clicks": 4545.0,
+        "revenue": 1022.93
+      },
+      {
+        "campaign_name": "MEN SIGNATURE SOFT",
+        "spend": 24347.66,
+        "impressions": 15803502,
+        "clicks": 224796.0,
+        "revenue": 40592.21
+      },
+      {
+        "campaign_name": "MEN SIGNATURE SOT",
+        "spend": 375.57,
+        "impressions": 377638,
+        "clicks": 4444.0,
+        "revenue": 0.0
+      },
+      {
+        "campaign_name": "MEN Si nature Soft",
+        "spend": 282.92,
+        "impressions": 147761,
+        "clicks": 2412.0,
+        "revenue": 481.43
+      },
+      {
+        "campaign_name": "MEN Sigature Soft",
+        "spend": 782.58,
+        "impressions": 473684,
+        "clicks": 6974.0,
+        "revenue": 1246.79
+      },
+      {
+        "campaign_name": "MEN Sign-ture Soft",
+        "spend": 613.96,
+        "impressions": 507897,
+        "clicks": 7665.0,
+        "revenue": 1603.4
+      },
+      {
+        "campaign_name": "MEN Signa-ure Soft",
+        "spend": 653.05,
+        "impressions": 138882,
+        "clicks": 2988.0,
+        "revenue": 584.95
+      },
+      {
+        "campaign_name": "MEN Signatre Soft",
+        "spend": 596.78,
+        "impressions": 435189,
+        "clicks": 6485.0,
+        "revenue": 1769.77
+      },
+      {
+        "campaign_name": "MEN Signatu e Soft",
+        "spend": 895.0,
+        "impressions": 233855,
+        "clicks": 3078.0,
+        "revenue": 434.48
+      },
+      {
+        "campaign_name": "MEN Signatue Soft",
+        "spend": 891.09,
+        "impressions": 178094,
+        "clicks": 2955.0,
+        "revenue": 831.84
+      },
+      {
+        "campaign_name": "MEN Signature  oft",
+        "spend": 761.92,
+        "impressions": 398276,
+        "clicks": 4911.0,
+        "revenue": 1056.63
+      },
+      {
+        "campaign_name": "MEN Signature Sft",
+        "spend": 435.57,
+        "impressions": 209339,
+        "clicks": 2666.0,
+        "revenue": 659.53
+      },
+      {
+        "campaign_name": "MEN Signature Soft",
+        "spend": 79640.54,
+        "impressions": 43747594,
+        "clicks": 625181.0,
+        "revenue": 122760.92
+      },
+      {
+        "campaign_name": "MEN Signature Sot",
+        "spend": 1245.63,
+        "impressions": 388868,
+        "clicks": 4790.0,
+        "revenue": 1187.97
+      },
+      {
+        "campaign_name": "MEN Signature-Soft",
+        "spend": 242.52,
+        "impressions": 62545,
+        "clicks": 1182.0,
+        "revenue": 350.09
+      },
+      {
+        "campaign_name": "MEN Sinature Soft",
+        "spend": 427.61,
+        "impressions": 321405,
+        "clicks": 3152.0,
+        "revenue": 812.01
+      },
+      {
+        "campaign_name": "MEN | ATHLEISURE COOLING",
+        "spend": 22308.2,
+        "impressions": 14371513,
+        "clicks": 324502.0,
+        "revenue": 334368.66
+      },
+      {
+        "campaign_name": "MEN | ATHLEISURECOOLING",
+        "spend": 1031.07,
+        "impressions": 162622,
+        "clicks": 3733.0,
+        "revenue": 0.0
+      },
+      {
+        "campaign_name": "MEN-SIGNATURE SOFT",
+        "spend": 1291.57,
+        "impressions": 370840,
+        "clicks": 4088.0,
+        "revenue": 757.05
+      },
+      {
+        "campaign_name": "MEN_ ignature_Soft",
+        "spend": 97.57,
+        "impressions": 496057,
+        "clicks": 10077.0,
+        "revenue": 1489.12
+      },
+      {
+        "campaign_name": "MEN_Si nature_Soft",
+        "spend": 354.75,
+        "impressions": 310376,
+        "clicks": 4416.0,
+        "revenue": 849.2
+      },
+      {
+        "campaign_name": "MEN_Signa ure_Soft",
+        "spend": 0.0,
+        "impressions": 193660,
+        "clicks": 3214.0,
+        "revenue": 1124.53
+      },
+      {
+        "campaign_name": "MEN_Signatu e_Soft",
+        "spend": 635.03,
+        "impressions": 334090,
+        "clicks": 4530.0,
+        "revenue": 1309.85
+      },
+      {
+        "campaign_name": "MEN_Signature_S ft",
+        "spend": 794.41,
+        "impressions": 123885,
+        "clicks": 1470.0,
+        "revenue": 262.48
+      },
+      {
+        "campaign_name": "MEN_Signature_Soft",
+        "spend": 19002.31,
+        "impressions": 10015869,
+        "clicks": 154856.0,
+        "revenue": 29618.52
+      },
+      {
+        "campaign_name": "MEN| ATHLEISURE COOLING",
+        "spend": 456.94,
+        "impressions": 95434,
+        "clicks": 1620.0,
+        "revenue": 1438.31
+      },
+      {
+        "campaign_name": "Me   Premium  Modal",
+        "spend": 653.41,
+        "impressions": 403636,
+        "clicks": 2454.0,
+        "revenue": 1525.15
+      },
+      {
+        "campaign_name": "Me  Premium Modal",
+        "spend": 425.5,
+        "impressions": 510453,
+        "clicks": 5375.0,
+        "revenue": 2620.72
+      },
+      {
+        "campaign_name": "Me- Premium Modal",
+        "spend": 875.79,
+        "impressions": 205972,
+        "clicks": 2547.0,
+        "revenue": 1452.7
+      },
+      {
+        "campaign_name": "Me- | Athleisure Cooling",
+        "spend": 529.16,
+        "impressions": 450720,
+        "clicks": 8002.0,
+        "revenue": 8640.71
+      },
+      {
+        "campaign_name": "Me-_Bold_Colors_Drop",
+        "spend": 590.81,
+        "impressions": 60036,
+        "clicks": 696.0,
+        "revenue": 249.92
+      },
+      {
+        "campaign_name": "Men   Athleisure Cooling",
+        "spend": 182.87,
+        "impressions": 76947,
+        "clicks": 1654.0,
+        "revenue": 1854.93
+      },
+      {
+        "campaign_name": "Men   old  Colors  Drop",
+        "spend": 156.85,
+        "impressions": 436699,
+        "clicks": 5762.0,
+        "revenue": 3459.01
+      },
+      {
+        "campaign_name": "Men  Bold  Colors  Drop",
+        "spend": 25200.27,
+        "impressions": 14668981,
+        "clicks": 139367.0,
+        "revenue": 46525.79
+      },
+      {
+        "campaign_name": "Men  Bold  Coors  Drop",
+        "spend": 359.02,
+        "impressions": 21626,
+        "clicks": 155.0,
+        "revenue": 60.04
+      },
+      {
+        "campaign_name": "Men  C mfortMax  Launch",
+        "spend": 940.72,
+        "impressions": 414433,
+        "clicks": 7660.0,
+        "revenue": 6055.03
+      },
+      {
+        "campaign_name": "Men  C-mfortMax  Launch",
+        "spend": 195.59,
+        "impressions": 501720,
+        "clicks": 6845.0,
+        "revenue": 4040.04
+      },
+      {
+        "campaign_name": "Men  Co fortMax  Launch",
+        "spend": 336.69,
+        "impressions": 142442,
+        "clicks": 1546.0,
+        "revenue": 1150.77
+      },
+      {
+        "campaign_name": "Men  CofortMax  Launch",
+        "spend": 241.81,
+        "impressions": 73664,
+        "clicks": 1707.0,
+        "revenue": 1804.66
+      },
+      {
+        "campaign_name": "Men  Comf rtMax  Launch",
+        "spend": 853.76,
+        "impressions": 333371,
+        "clicks": 4872.0,
+        "revenue": 3109.0
+      },
+      {
+        "campaign_name": "Men  ComfortMa-  Launch",
+        "spend": 711.98,
+        "impressions": 218547,
+        "clicks": 3372.0,
+        "revenue": 2255.09
+      },
+      {
+        "campaign_name": "Men  ComfortMax  Launch",
+        "spend": 21547.23,
+        "impressions": 13092448,
+        "clicks": 187911.0,
+        "revenue": 139428.38
+      },
+      {
+        "campaign_name": "Men  Premium  Modal",
+        "spend": 24709.82,
+        "impressions": 13285756,
+        "clicks": 143268.0,
+        "revenue": 124601.66
+      },
+      {
+        "campaign_name": "Men  old  Colors  Drop",
+        "spend": 246.1,
+        "impressions": 409168,
+        "clicks": 4123.0,
+        "revenue": 1062.79
+      },
+      {
+        "campaign_name": "Men  remium  Modal",
+        "spend": 862.97,
+        "impressions": 474405,
+        "clicks": 6225.0,
+        "revenue": 5821.75
+      },
+      {
+        "campaign_name": "Men  remium Modal",
+        "spend": 442.62,
+        "impressions": 385452,
+        "clicks": 4019.0,
+        "revenue": 2783.46
+      },
+      {
+        "campaign_name": "Men  |  Athlei ure  Cooling",
+        "spend": 77.33,
+        "impressions": 83906,
+        "clicks": 1850.0,
+        "revenue": 2313.52
+      },
+      {
+        "campaign_name": "Men  |  Athleisure  Co ling",
+        "spend": 375.98,
+        "impressions": 365385,
+        "clicks": 9144.0,
+        "revenue": 9026.59
+      },
+      {
+        "campaign_name": "Men  |  Athleisure  Coling",
+        "spend": 455.41,
+        "impressions": 57316,
+        "clicks": 1148.0,
+        "revenue": 620.68
+      },
+      {
+        "campaign_name": "Men  |  Athleisure  Cooling",
+        "spend": 21873.31,
+        "impressions": 12467787,
+        "clicks": 287853.0,
+        "revenue": 289654.87
+      },
+      {
+        "campaign_name": "Men  |  Athleisure Cooling",
+        "spend": 184.86,
+        "impressions": 321485,
+        "clicks": 8323.0,
+        "revenue": 5889.46
+      },
+      {
+        "campaign_name": "Men -old Colors Drop",
+        "spend": 326.71,
+        "impressions": 290072,
+        "clicks": 2419.0,
+        "revenue": 700.49
+      },
+      {
+        "campaign_name": "Men -remium Modal",
+        "spend": 301.88,
+        "impressions": 67456,
+        "clicks": 756.0,
+        "revenue": 407.77
+      },
+      {
+        "campaign_name": "Men -|  Athleisure  Cooling",
+        "spend": 0.0,
+        "impressions": 120672,
+        "clicks": 0.0,
+        "revenue": 3978.72
+      },
+      {
+        "campaign_name": "Men B ld Colors Drop",
+        "spend": 297.34,
+        "impressions": 310514,
+        "clicks": 3725.0,
+        "revenue": 1777.55
+      },
+      {
+        "campaign_name": "Men B-ld Colors Drop",
+        "spend": 356.25,
+        "impressions": 137218,
+        "clicks": 909.0,
+        "revenue": 325.46
+      },
+      {
+        "campaign_name": "Men Bol Colors Drop",
+        "spend": 486.31,
+        "impressions": 294602,
+        "clicks": 2826.0,
+        "revenue": 691.14
+      },
+      {
+        "campaign_name": "Men Bold -olors Drop",
+        "spend": 288.14,
+        "impressions": 208052,
+        "clicks": 1929.0,
+        "revenue": 625.76
+      },
+      {
+        "campaign_name": "Men Bold C-lors Drop",
+        "spend": 1080.38,
+        "impressions": 207047,
+        "clicks": 2700.0,
+        "revenue": 674.06
+      },
+      {
+        "campaign_name": "Men Bold Col-rs Drop",
+        "spend": 58.25,
+        "impressions": 367632,
+        "clicks": 3085.0,
+        "revenue": 931.43
+      },
+      {
+        "campaign_name": "Men Bold Colo s Drop",
+        "spend": 478.17,
+        "impressions": 466682,
+        "clicks": 5422.0,
+        "revenue": 1789.55
+      },
+      {
+        "campaign_name": "Men Bold Colo-s Drop",
+        "spend": 314.4,
+        "impressions": 287626,
+        "clicks": 3547.0,
+        "revenue": 1496.55
+      },
+      {
+        "campaign_name": "Men Bold Color- Drop",
+        "spend": 195.48,
+        "impressions": 14882,
+        "clicks": 169.0,
+        "revenue": 62.96
+      },
+      {
+        "campaign_name": "Men Bold Colors  rop",
+        "spend": 829.34,
+        "impressions": 210987,
+        "clicks": 2485.0,
+        "revenue": 614.67
+      },
+      {
+        "campaign_name": "Men Bold Colors Dr p",
+        "spend": 316.29,
+        "impressions": 30932,
+        "clicks": 275.0,
+        "revenue": 74.35
+      },
+      {
+        "campaign_name": "Men Bold Colors Drop",
+        "spend": 93111.31,
+        "impressions": 53148455,
+        "clicks": 440112.0,
+        "revenue": 161990.05
+      },
+      {
+        "campaign_name": "Men Bold Colors-Drop",
+        "spend": 330.67,
+        "impressions": 508533,
+        "clicks": 6391.0,
+        "revenue": 2326.44
+      },
+      {
+        "campaign_name": "Men BoldColors Drop",
+        "spend": 907.97,
+        "impressions": 173827,
+        "clicks": 1060.0,
+        "revenue": 460.81
+      },
+      {
+        "campaign_name": "Men Comf-rtMax Launch",
+        "spend": 2126.04,
+        "impressions": 1186683,
+        "clicks": 17947.0,
+        "revenue": 15404.82
+      },
+      {
+        "campaign_name": "Men Comfo tMax Launch",
+        "spend": 685.57,
+        "impressions": 359404,
+        "clicks": 5333.0,
+        "revenue": 3916.82
+      },
+      {
+        "campaign_name": "Men Comfo tmax Launch",
+        "spend": 278.08,
+        "impressions": 313219,
+        "clicks": 6972.0,
+        "revenue": 6758.64
+      },
+      {
+        "campaign_name": "Men ComforMax Launch",
+        "spend": 137.81,
+        "impressions": 124070,
+        "clicks": 2420.0,
+        "revenue": 2877.14
+      },
+      {
+        "campaign_name": "Men Comfort-ax Launch",
+        "spend": 170.95,
+        "impressions": 330875,
+        "clicks": 5601.0,
+        "revenue": 4829.13
+      },
+      {
+        "campaign_name": "Men ComfortMax L unch",
+        "spend": 793.98,
+        "impressions": 343595,
+        "clicks": 5307.0,
+        "revenue": 4387.64
+      },
+      {
+        "campaign_name": "Men ComfortMax Lau-ch",
+        "spend": 643.79,
+        "impressions": 302849,
+        "clicks": 3728.0,
+        "revenue": 2322.6099999999997
+      },
+      {
+        "campaign_name": "Men ComfortMax Launch",
+        "spend": 67303.07,
+        "impressions": 39561220,
+        "clicks": 593664.0,
+        "revenue": 454689.35
+      },
+      {
+        "campaign_name": "Men ComfortMax Lunch",
+        "spend": 0.0,
+        "impressions": 157562,
+        "clicks": 2038.0,
+        "revenue": 1178.68
+      },
+      {
+        "campaign_name": "Men ComfortMax_Launch",
+        "spend": 524.48,
+        "impressions": 294124,
+        "clicks": 4828.0,
+        "revenue": 3484.76
+      },
+      {
+        "campaign_name": "Men Comfortma- Launch",
+        "spend": 135.5,
+        "impressions": 386845,
+        "clicks": 5599.0,
+        "revenue": 5028.72
+      },
+      {
+        "campaign_name": "Men Comfortmax Lau ch",
+        "spend": 165.12,
+        "impressions": 368092,
+        "clicks": 8592.0,
+        "revenue": 3733.47
+      },
+      {
+        "campaign_name": "Men Comfortmax Launch",
+        "spend": 28202.18,
+        "impressions": 13245493,
+        "clicks": 216866.0,
+        "revenue": 163300.43
+      },
+      {
+        "campaign_name": "Men Comfortmax Lunch",
+        "spend": 794.13,
+        "impressions": 338152,
+        "clicks": 6489.0,
+        "revenue": 4272.38
+      },
+      {
+        "campaign_name": "Men Pr-mium Modal",
+        "spend": 289.52,
+        "impressions": 510469,
+        "clicks": 0.0,
+        "revenue": 5872.07
+      },
+      {
+        "campaign_name": "Men Pre ium Modal",
+        "spend": 215.29,
+        "impressions": 123022,
+        "clicks": 1335.0,
+        "revenue": 969.43
+      },
+      {
+        "campaign_name": "Men Prem um Modal",
+        "spend": 477.73,
+        "impressions": 37208,
+        "clicks": 288.0,
+        "revenue": 159.1
+      },
+      {
+        "campaign_name": "Men Premiu- Modal",
+        "spend": 499.5,
+        "impressions": 222084,
+        "clicks": 0.0,
+        "revenue": 2013.94
+      },
+      {
+        "campaign_name": "Men Premium -odal",
+        "spend": 542.42,
+        "impressions": 118261,
+        "clicks": 775.0,
+        "revenue": 861.25
+      },
+      {
+        "campaign_name": "Men Premium M-dal",
+        "spend": 840.63,
+        "impressions": 336441,
+        "clicks": 3295.0,
+        "revenue": 2230.9
+      },
+      {
+        "campaign_name": "Men Premium Mod-l",
+        "spend": 486.73,
+        "impressions": 122852,
+        "clicks": 1236.0,
+        "revenue": 1321.41
+      },
+      {
+        "campaign_name": "Men Premium Modal",
+        "spend": 100371.84,
+        "impressions": 57021223,
+        "clicks": 604792.0,
+        "revenue": 525430.59
+      },
+      {
+        "campaign_name": "Men Sig-ature Soft",
+        "spend": 104.66,
+        "impressions": 276076,
+        "clicks": 3534.0,
+        "revenue": 559.47
+      },
+      {
+        "campaign_name": "Men Sigature Soft",
+        "spend": 210.78,
+        "impressions": 335157,
+        "clicks": 4806.0,
+        "revenue": 821.29
+      },
+      {
+        "campaign_name": "Men Signature Soft",
+        "spend": 20574.18,
+        "impressions": 9789201,
+        "clicks": 142392.0,
+        "revenue": 32677.18
+      },
+      {
+        "campaign_name": "Men Signture Soft",
+        "spend": 86.57,
+        "impressions": 206825,
+        "clicks": 2988.0,
+        "revenue": 463.28
+      },
+      {
+        "campaign_name": "Men remium Modal",
+        "spend": 506.68,
+        "impressions": 367130,
+        "clicks": 3100.0,
+        "revenue": 1321.27
+      },
+      {
+        "campaign_name": "Men | Ath eisure Cooling",
+        "spend": 906.42,
+        "impressions": 330406,
+        "clicks": 7482.0,
+        "revenue": 10214.71
+      },
+      {
+        "campaign_name": "Men | Athlei ure Cooling",
+        "spend": 159.19,
+        "impressions": 365266,
+        "clicks": 6813.0,
+        "revenue": 13583.5
+      },
+      {
+        "campaign_name": "Men | Athlei-ure Cooling",
+        "spend": 143.57,
+        "impressions": 38910,
+        "clicks": 989.0,
+        "revenue": 1558.23
+      },
+      {
+        "campaign_name": "Men | Athleis re Cooling",
+        "spend": 110.42,
+        "impressions": 180813,
+        "clicks": 2537.0,
+        "revenue": 2878.6
+      },
+      {
+        "campaign_name": "Men | Athleisur- Cooling",
+        "spend": 262.67,
+        "impressions": 80792,
+        "clicks": 1648.0,
+        "revenue": 1536.74
+      },
+      {
+        "campaign_name": "Men | Athleisure Cooling",
+        "spend": 68774.22,
+        "impressions": 37567924,
+        "clicks": 763232.0,
+        "revenue": 799610.08
+      },
+      {
+        "campaign_name": "Men | thleisure Cooling",
+        "spend": 352.51,
+        "impressions": 387995,
+        "clicks": 9581.0,
+        "revenue": 12115.22
+      },
+      {
+        "campaign_name": "Men |Athleisure Cooling",
+        "spend": 188.72,
+        "impressions": 324005,
+        "clicks": 6736.0,
+        "revenue": 4320.19
+      },
+      {
+        "campaign_name": "Men- Premium  Modal",
+        "spend": 176.92,
+        "impressions": 301636,
+        "clicks": 2454.0,
+        "revenue": 2446.52
+      },
+      {
+        "campaign_name": "Men-Athleisure Cooli-g",
+        "spend": 536.26,
+        "impressions": 460080,
+        "clicks": 11757.0,
+        "revenue": 0.0
+      },
+      {
+        "campaign_name": "Men-Athleisure Cooling",
+        "spend": 25121.79,
+        "impressions": 15608606,
+        "clicks": 292402.0,
+        "revenue": 335536.13
+      },
+      {
+        "campaign_name": "Men-Bold Colors Drop",
+        "spend": 1057.18,
+        "impressions": 191771,
+        "clicks": 2683.0,
+        "revenue": 923.25
+      },
+      {
+        "campaign_name": "Men-Comfortmax Launch",
+        "spend": 667.58,
+        "impressions": 345771,
+        "clicks": 6103.0,
+        "revenue": 1829.19
+      },
+      {
+        "campaign_name": "Men-Premium Modal",
+        "spend": 317.65,
+        "impressions": 285548,
+        "clicks": 2814.0,
+        "revenue": 3197.45
+      },
+      {
+        "campaign_name": "Men-thleisure Cooling",
+        "spend": 899.8,
+        "impressions": 198524,
+        "clicks": 5653.0,
+        "revenue": 4947.93
+      },
+      {
+        "campaign_name": "MenComfortmax Launch",
+        "spend": 927.85,
+        "impressions": 363786,
+        "clicks": 6235.0,
+        "revenue": 2916.02
+      },
+      {
+        "campaign_name": "Men_Bold_Co ors_Drop",
+        "spend": 130.36,
+        "impressions": 300567,
+        "clicks": 3907.0,
+        "revenue": 1144.66
+      },
+      {
+        "campaign_name": "Men_Bold_Colors_Drop",
+        "spend": 23921.14,
+        "impressions": 12565923,
+        "clicks": 117198.0,
+        "revenue": 40967.520000000004
+      },
+      {
+        "campaign_name": "Men_Co fortMax_Launch",
+        "spend": 383.91,
+        "impressions": 56204,
+        "clicks": 1275.0,
+        "revenue": 1224.19
+      },
+      {
+        "campaign_name": "Men_Com-ortMax_Launch",
+        "spend": 591.06,
+        "impressions": 253112,
+        "clicks": 4251.0,
+        "revenue": 3684.7
+      },
+      {
+        "campaign_name": "Men_Comf-rtMax_Launch",
+        "spend": 0.0,
+        "impressions": 442839,
+        "clicks": 6497.0,
+        "revenue": 4480.64
+      },
+      {
+        "campaign_name": "Men_ComfortMax_Launch",
+        "spend": 32150.27,
+        "impressions": 17395084,
+        "clicks": 274501.0,
+        "revenue": 233658.43
+      },
+      {
+        "campaign_name": "Men_Premium_Modal",
+        "spend": 22550.52,
+        "impressions": 12893928,
+        "clicks": 125519.0,
+        "revenue": 113044.18
+      },
+      {
+        "campaign_name": "Men_|_Athleisure_Cooling",
+        "spend": 29071.01,
+        "impressions": 16888868,
+        "clicks": 345571.0,
+        "revenue": 404834.33
+      },
+      {
+        "campaign_name": "Men_|_Athleiure_Cooling",
+        "spend": 478.33,
+        "impressions": 146013,
+        "clicks": 3099.0,
+        "revenue": 6291.64
+      },
+      {
+        "campaign_name": "Men_|_Atleisure_Cooling",
+        "spend": 668.0,
+        "impressions": 284604,
+        "clicks": 4897.0,
+        "revenue": 5287.52
+      },
+      {
+        "campaign_name": "Mn ComfortMax Launch",
+        "spend": 891.21,
+        "impressions": 481593,
+        "clicks": 7293.0,
+        "revenue": 7388.25
+      },
+      {
+        "campaign_name": "W MEN Cotton Classics",
+        "spend": 753.63,
+        "impressions": 516847,
+        "clicks": 4572.0,
+        "revenue": 11639.04
+      },
+      {
+        "campaign_name": "W MEN FIT & LIFT",
+        "spend": 1417.9,
+        "impressions": 936861,
+        "clicks": 14392.0,
+        "revenue": 4862.59
+      },
+      {
+        "campaign_name": "W men Fit & Lift",
+        "spend": 269.0,
+        "impressions": 483876,
+        "clicks": 10190.0,
+        "revenue": 5249.72
+      },
+      {
+        "campaign_name": "W men Summer Invisible",
+        "spend": 718.49,
+        "impressions": 271270,
+        "clicks": 2258.0,
+        "revenue": 764.82
+      },
+      {
+        "campaign_name": "W men-Studio Sports",
+        "spend": 211.43,
+        "impressions": 469855,
+        "clicks": 5461.0,
+        "revenue": 8044.92
+      },
+      {
+        "campaign_name": "W-men  |  Studio  Sports",
+        "spend": 706.5,
+        "impressions": 234642,
+        "clicks": 4239.0,
+        "revenue": 3972.18
+      },
+      {
+        "campaign_name": "W-men Fit & Lift",
+        "spend": 245.65,
+        "impressions": 168985,
+        "clicks": 3474.0,
+        "revenue": 1168.65
+      },
+      {
+        "campaign_name": "WMEN Cotton Classics",
+        "spend": 445.32,
+        "impressions": 326703,
+        "clicks": 4136.0,
+        "revenue": 4882.93
+      },
+      {
+        "campaign_name": "WMEN Seamless Everyday",
+        "spend": 138.86,
+        "impressions": 222142,
+        "clicks": 2182.0,
+        "revenue": 4324.74
+      },
+      {
+        "campaign_name": "WOEN  Cotton  Classics",
+        "spend": 654.14,
+        "impressions": 225783,
+        "clicks": 1228.0,
+        "revenue": 1749.16
+      },
+      {
+        "campaign_name": "WOEN FIT & LIFT",
+        "spend": 503.28,
+        "impressions": 282108,
+        "clicks": 1933.0,
+        "revenue": 596.34
+      },
+      {
+        "campaign_name": "WOM N FIT & LIFT",
+        "spend": 853.33,
+        "impressions": 132314,
+        "clicks": 3023.0,
+        "revenue": 617.39
+      },
+      {
+        "campaign_name": "WOME SEAMLESS EVERYDAY",
+        "spend": 310.25,
+        "impressions": 19041,
+        "clicks": 216.0,
+        "revenue": 444.63
+      },
+      {
+        "campaign_name": "WOMEN  -eamless  Everyday",
+        "spend": 128.41,
+        "impressions": 88153,
+        "clicks": 857.0,
+        "revenue": 1628.11
+      },
+      {
+        "campaign_name": "WOMEN  Cotto-  Classics",
+        "spend": 186.23,
+        "impressions": 262889,
+        "clicks": 4066.0,
+        "revenue": 4829.68
+      },
+      {
+        "campaign_name": "WOMEN  Cotton  Cl-ssics",
+        "spend": 184.48,
+        "impressions": 106615,
+        "clicks": 1301.0,
+        "revenue": 2296.59
+      },
+      {
+        "campaign_name": "WOMEN  Cotton  Cla-sics",
+        "spend": 535.96,
+        "impressions": 133791,
+        "clicks": 1656.0,
+        "revenue": 1607.8
+      },
+      {
+        "campaign_name": "WOMEN  Cotton  Classics",
+        "spend": 24989.56,
+        "impressions": 12517058,
+        "clicks": 121802.0,
+        "revenue": 171023.59
+      },
+      {
+        "campaign_name": "WOMEN  Seamles   Everyday",
+        "spend": 263.73,
+        "impressions": 109081,
+        "clicks": 993.0,
+        "revenue": 1190.89
+      },
+      {
+        "campaign_name": "WOMEN  Seamless  Eve yday",
+        "spend": 1155.47,
+        "impressions": 435301,
+        "clicks": 5388.0,
+        "revenue": 6673.7
+      },
+      {
+        "campaign_name": "WOMEN  Seamless  Everyday",
+        "spend": 23391.68,
+        "impressions": 14988598,
+        "clicks": 109131.0,
+        "revenue": 126002.23
+      },
+      {
+        "campaign_name": "WOMEN  Seamless- Everyday",
+        "spend": 913.96,
+        "impressions": 448721,
+        "clicks": 4676.0,
+        "revenue": 4707.29
+      },
+      {
+        "campaign_name": "WOMEN C tton Classics",
+        "spend": 1069.98,
+        "impressions": 740485,
+        "clicks": 8601.0,
+        "revenue": 11061.52
+      },
+      {
+        "campaign_name": "WOMEN COTTON CLASS-CS",
+        "spend": 181.31,
+        "impressions": 312305,
+        "clicks": 3840.0,
+        "revenue": 3645.21
+      },
+      {
+        "campaign_name": "WOMEN COTTON CLASSICS",
+        "spend": 23694.29,
+        "impressions": 13068292,
+        "clicks": 141218.0,
+        "revenue": 186772.54
+      },
+      {
+        "campaign_name": "WOMEN COTTON CLASSIS",
+        "spend": 706.74,
+        "impressions": 346839,
+        "clicks": 3334.0,
+        "revenue": 3315.25
+      },
+      {
+        "campaign_name": "WOMEN COTTON LASSICS",
+        "spend": 515.4,
+        "impressions": 258390,
+        "clicks": 2635.0,
+        "revenue": 5765.55
+      },
+      {
+        "campaign_name": "WOMEN Cot-on Classics",
+        "spend": 1042.72,
+        "impressions": 452982,
+        "clicks": 4311.0,
+        "revenue": 4867.33
+      },
+      {
+        "campaign_name": "WOMEN Coton Classics",
+        "spend": 1348.33,
+        "impressions": 816211,
+        "clicks": 10291.0,
+        "revenue": 17134.58
+      },
+      {
+        "campaign_name": "WOMEN Cotton Cla-sics",
+        "spend": 220.96,
+        "impressions": 18721,
+        "clicks": 206.0,
+        "revenue": 362.5
+      },
+      {
+        "campaign_name": "WOMEN Cotton Classics",
+        "spend": 71317.65,
+        "impressions": 41269197,
+        "clicks": 416846.0,
+        "revenue": 518516.92
+      },
+      {
+        "campaign_name": "WOMEN Cotton Classis",
+        "spend": 761.06,
+        "impressions": 28107,
+        "clicks": 353.0,
+        "revenue": 691.48
+      },
+      {
+        "campaign_name": "WOMEN Ctton Classics",
+        "spend": 463.56,
+        "impressions": 462747,
+        "clicks": 7858.0,
+        "revenue": 7586.51
+      },
+      {
+        "campaign_name": "WOMEN FIT  LIFT",
+        "spend": 844.99,
+        "impressions": 177266,
+        "clicks": 3693.0,
+        "revenue": 896.44
+      },
+      {
+        "campaign_name": "WOMEN FIT & -IFT",
+        "spend": 780.13,
+        "impressions": 240537,
+        "clicks": 5639.0,
+        "revenue": 1553.1100000000001
+      },
+      {
+        "campaign_name": "WOMEN FIT & LIFT",
+        "spend": 31494.24,
+        "impressions": 17506526,
+        "clicks": 316219.0,
+        "revenue": 120533.79
+      },
+      {
+        "campaign_name": "WOMEN SEAM ESS EVERYDAY",
+        "spend": 991.33,
+        "impressions": 381636,
+        "clicks": 3519.0,
+        "revenue": 3296.06
+      },
+      {
+        "campaign_name": "WOMEN SEAMLESS EV RYDAY",
+        "spend": 380.35,
+        "impressions": 231358,
+        "clicks": 1822.0,
+        "revenue": 2907.24
+      },
+      {
+        "campaign_name": "WOMEN SEAMLESS EVE YDAY",
+        "spend": 219.04,
+        "impressions": 76426,
+        "clicks": 574.0,
+        "revenue": 649.39
+      },
+      {
+        "campaign_name": "WOMEN SEAMLESS EVERYDAY",
+        "spend": 22037.97,
+        "impressions": 14359473,
+        "clicks": 112879.0,
+        "revenue": 131786.36
+      },
+      {
+        "campaign_name": "WOMEN SUMMER I VISIBLE",
+        "spend": 385.74,
+        "impressions": 469340,
+        "clicks": 6417.0,
+        "revenue": 7361.49
+      },
+      {
+        "campaign_name": "WOMEN SUMMER INVISIBE",
+        "spend": 599.92,
+        "impressions": 83497,
+        "clicks": 1038.0,
+        "revenue": 624.61
+      },
+      {
+        "campaign_name": "WOMEN SUMMER INVISIBLE",
+        "spend": 25786.35,
+        "impressions": 13940883,
+        "clicks": 141867.0,
+        "revenue": 113465.44
+      },
+      {
+        "campaign_name": "WOMEN SUMMER INVSIBLE",
+        "spend": 459.81,
+        "impressions": 16115,
+        "clicks": 172.0,
+        "revenue": 200.45
+      },
+      {
+        "campaign_name": "WOMEN Seamless E eryday",
+        "spend": 133.85,
+        "impressions": 115664,
+        "clicks": 1247.0,
+        "revenue": 1988.76
+      },
+      {
+        "campaign_name": "WOMEN Seamless Eeryday",
+        "spend": 272.79,
+        "impressions": 377449,
+        "clicks": 3623.0,
+        "revenue": 4500.88
+      },
+      {
+        "campaign_name": "WOMEN Seamless Everyday",
+        "spend": 73693.9,
+        "impressions": 43874355,
+        "clicks": 375428.0,
+        "revenue": 435614.84
+      },
+      {
+        "campaign_name": "WOMEN Seamless Everydy",
+        "spend": 153.97,
+        "impressions": 463408,
+        "clicks": 2438.0,
+        "revenue": 2143.07
+      },
+      {
+        "campaign_name": "WOMEN Semless Everyday",
+        "spend": 276.93,
+        "impressions": 97354,
+        "clicks": 0.0,
+        "revenue": 902.98
+      },
+      {
+        "campaign_name": "WOMEN eamless Everyday",
+        "spend": 112.03,
+        "impressions": 40709,
+        "clicks": 352.0,
+        "revenue": 242.22
+      },
+      {
+        "campaign_name": "WOMEN otton Classics",
+        "spend": 742.08,
+        "impressions": 305171,
+        "clicks": 3272.0,
+        "revenue": 4678.65
+      },
+      {
+        "campaign_name": "WOMEN | STUDIO SPORTS",
+        "spend": 18710.55,
+        "impressions": 12018159,
+        "clicks": 137584.0,
+        "revenue": 183385.74
+      },
+      {
+        "campaign_name": "WOMEN | SUDIO SPORTS",
+        "spend": 266.55,
+        "impressions": 207501,
+        "clicks": 1920.0,
+        "revenue": 2115.3
+      },
+      {
+        "campaign_name": "WOMEN-FIT & LIFT",
+        "spend": 66.19,
+        "impressions": 138931,
+        "clicks": 3506.0,
+        "revenue": 788.89
+      },
+      {
+        "campaign_name": "WOMENSeamless Everyday",
+        "spend": 140.67,
+        "impressions": 174848,
+        "clicks": 1590.0,
+        "revenue": 1618.88
+      },
+      {
+        "campaign_name": "WOMEN_Cot-on_Classics",
+        "spend": 961.56,
+        "impressions": 512834,
+        "clicks": 0.0,
+        "revenue": 3144.31
+      },
+      {
+        "campaign_name": "WOMEN_Cotton_Clas ics",
+        "spend": 225.92,
+        "impressions": 144887,
+        "clicks": 2071.0,
+        "revenue": 3587.26
+      },
+      {
+        "campaign_name": "WOMEN_Cotton_Classics",
+        "spend": 22592.19,
+        "impressions": 13912457,
+        "clicks": 140889.0,
+        "revenue": 191391.24
+      },
+      {
+        "campaign_name": "WOMEN_Seamless_Ever-day",
+        "spend": 194.91,
+        "impressions": 142145,
+        "clicks": 1154.0,
+        "revenue": 1240.07
+      },
+      {
+        "campaign_name": "WOMEN_Seamless_Everyday",
+        "spend": 28172.89,
+        "impressions": 12568757,
+        "clicks": 99408.0,
+        "revenue": 102622.56
+      },
+      {
+        "campaign_name": "WOMEN_otton_Classics",
+        "spend": 684.86,
+        "impressions": 386204,
+        "clicks": 4636.0,
+        "revenue": 9846.16
+      },
+      {
+        "campaign_name": "WOMN Cotton Classics",
+        "spend": 353.98,
+        "impressions": 209039,
+        "clicks": 2404.0,
+        "revenue": 2315.48
+      },
+      {
+        "campaign_name": "WOMN_Cotton_Classics",
+        "spend": 147.45,
+        "impressions": 243469,
+        "clicks": 1462.0,
+        "revenue": 1434.76
+      },
+      {
+        "campaign_name": "Wmen | Studio Sports",
+        "spend": 446.18,
+        "impressions": 182623,
+        "clicks": 1135.0,
+        "revenue": 868.23
+      },
+      {
+        "campaign_name": "Wmen_Fit_&_Lift",
+        "spend": 318.24,
+        "impressions": 177675,
+        "clicks": 2267.0,
+        "revenue": 827.22
+      },
+      {
+        "campaign_name": "Wo en  Fit  &  Lift",
+        "spend": 675.53,
+        "impressions": 232292,
+        "clicks": 5187.0,
+        "revenue": 1886.8
+      },
+      {
+        "campaign_name": "Wo en Fit & Lift",
+        "spend": 675.83,
+        "impressions": 283119,
+        "clicks": 5338.0,
+        "revenue": 1978.29
+      },
+      {
+        "campaign_name": "Wo-en  |  Studio  Sports",
+        "spend": 286.41,
+        "impressions": 253623,
+        "clicks": 3146.0,
+        "revenue": 6174.38
+      },
+      {
+        "campaign_name": "Wo-en Fit & Lift",
+        "spend": 536.69,
+        "impressions": 513751,
+        "clicks": 9053.0,
+        "revenue": 6120.78
+      },
+      {
+        "campaign_name": "Woen Fit and Lift",
+        "spend": 563.73,
+        "impressions": 277850,
+        "clicks": 5069.0,
+        "revenue": 1778.01
+      },
+      {
+        "campaign_name": "Wom n  Fit  &  Lift",
+        "spend": 553.99,
+        "impressions": 266731,
+        "clicks": 5971.0,
+        "revenue": 1523.39
+      },
+      {
+        "campaign_name": "Wom n Fit & Lift",
+        "spend": 656.5699999999999,
+        "impressions": 585307,
+        "clicks": 11765.0,
+        "revenue": 7331.969999999999
+      },
+      {
+        "campaign_name": "Wom n-Studio Sports",
+        "spend": 0.0,
+        "impressions": 264474,
+        "clicks": 3176.0,
+        "revenue": 2670.87
+      },
+      {
+        "campaign_name": "Wom-n Cotton Classics",
+        "spend": 786.8,
+        "impressions": 131808,
+        "clicks": 1618.0,
+        "revenue": 1850.57
+      },
+      {
+        "campaign_name": "Wom-n Fit & Lift",
+        "spend": 772.0,
+        "impressions": 74945,
+        "clicks": 0.0,
+        "revenue": 405.22
+      },
+      {
+        "campaign_name": "Wome  Fit & Lift",
+        "spend": 355.0,
+        "impressions": 354779,
+        "clicks": 5930.0,
+        "revenue": 3045.75
+      },
+      {
+        "campaign_name": "Wome  Fit and Lift",
+        "spend": 644.36,
+        "impressions": 390575,
+        "clicks": 7297.0,
+        "revenue": 1872.58
+      },
+      {
+        "campaign_name": "Women  -it  &  Lift",
+        "spend": 408.15,
+        "impressions": 185582,
+        "clicks": 3075.0,
+        "revenue": 871.62
+      },
+      {
+        "campaign_name": "Women  Fit     Lift",
+        "spend": 209.82,
+        "impressions": 434420,
+        "clicks": 6518.0,
+        "revenue": 2384.39
+      },
+      {
+        "campaign_name": "Women  Fit  &  Lft",
+        "spend": 737.83,
+        "impressions": 343448,
+        "clicks": 5303.0,
+        "revenue": 1567.64
+      },
+      {
+        "campaign_name": "Women  Fit  &  Lift",
+        "spend": 29240.56,
+        "impressions": 13898552,
+        "clicks": 247727.0,
+        "revenue": 97574.63
+      },
+      {
+        "campaign_name": "Women  it & Lift",
+        "spend": 99.12,
+        "impressions": 234283,
+        "clicks": 5933.0,
+        "revenue": 2050.4
+      },
+      {
+        "campaign_name": "Women  |  Studio  Sports",
+        "spend": 22697.91,
+        "impressions": 13298797,
+        "clicks": 144330.0,
+        "revenue": 232046.83000000002
+      },
+      {
+        "campaign_name": "Women  |  Studio Sports",
+        "spend": 237.6,
+        "impressions": 429047,
+        "clicks": 4396.0,
+        "revenue": 7346.1
+      },
+      {
+        "campaign_name": "Women -it & Lift",
+        "spend": 874.6,
+        "impressions": 296397,
+        "clicks": 6036.0,
+        "revenue": 2995.53
+      },
+      {
+        "campaign_name": "Women C-tton Classics",
+        "spend": 524.36,
+        "impressions": 52394,
+        "clicks": 417.0,
+        "revenue": 437.58
+      },
+      {
+        "campaign_name": "Women Co-ton Classics",
+        "spend": 1327.09,
+        "impressions": 221005,
+        "clicks": 2542.0,
+        "revenue": 3053.9500000000003
+      },
+      {
+        "campaign_name": "Women Cottn Classics",
+        "spend": 408.47,
+        "impressions": 217209,
+        "clicks": 1816.0,
+        "revenue": 2206.42
+      },
+      {
+        "campaign_name": "Women Cotton Clas ics",
+        "spend": 415.23,
+        "impressions": 461142,
+        "clicks": 6055.0,
+        "revenue": 0.0
+      },
+      {
+        "campaign_name": "Women Cotton Classics",
+        "spend": 23929.38,
+        "impressions": 15926665,
+        "clicks": 160915.0,
+        "revenue": 193125.2
+      },
+      {
+        "campaign_name": "Women Cotton Classis",
+        "spend": 767.78,
+        "impressions": 298357,
+        "clicks": 3902.0,
+        "revenue": 3761.38
+      },
+      {
+        "campaign_name": "Women Cotton lassics",
+        "spend": 557.64,
+        "impressions": 474673,
+        "clicks": 3937.0,
+        "revenue": 6133.66
+      },
+      {
+        "campaign_name": "Women F t & Lift",
+        "spend": 1002.51,
+        "impressions": 505885,
+        "clicks": 9085.0,
+        "revenue": 1763.36
+      },
+      {
+        "campaign_name": "Women Fi  & Lift",
+        "spend": 688.41,
+        "impressions": 283469,
+        "clicks": 4887.0,
+        "revenue": 0.0
+      },
+      {
+        "campaign_name": "Women Fit  Lift",
+        "spend": 256.95,
+        "impressions": 270275,
+        "clicks": 2249.0,
+        "revenue": 647.19
+      },
+      {
+        "campaign_name": "Women Fit & Lift",
+        "spend": 69376.85,
+        "impressions": 35799832,
+        "clicks": 596822.0,
+        "revenue": 235482.84
+      },
+      {
+        "campaign_name": "Women Fit & ift",
+        "spend": 703.44,
+        "impressions": 69410,
+        "clicks": 852.0,
+        "revenue": 197.61
+      },
+      {
+        "campaign_name": "Women Fit and Lift",
+        "spend": 21424.83,
+        "impressions": 11465907,
+        "clicks": 188402.0,
+        "revenue": 84759.56
+      },
+      {
+        "campaign_name": "Women Fit& Lift",
+        "spend": 552.64,
+        "impressions": 358256,
+        "clicks": 6706.0,
+        "revenue": 2349.63
+      },
+      {
+        "campaign_name": "Women Se mless Everyday",
+        "spend": 669.78,
+        "impressions": 118820,
+        "clicks": 1649.0,
+        "revenue": 2409.62
+      },
+      {
+        "campaign_name": "Women Seamless Eve yday",
+        "spend": 285.28,
+        "impressions": 176157,
+        "clicks": 0.0,
+        "revenue": 3276.85
+      },
+      {
+        "campaign_name": "Women Seamless Everyday",
+        "spend": 23621.45,
+        "impressions": 13727649,
+        "clicks": 102017.0,
+        "revenue": 128540.65
+      },
+      {
+        "campaign_name": "Women Semless Everyday",
+        "spend": 445.09,
+        "impressions": 151022,
+        "clicks": 1705.0,
+        "revenue": 1469.48
+      },
+      {
+        "campaign_name": "Women Sum er Invisible",
+        "spend": 220.86,
+        "impressions": 244146,
+        "clicks": 3048.0,
+        "revenue": 2566.37
+      },
+      {
+        "campaign_name": "Women Summ-r Invisible",
+        "spend": 401.36,
+        "impressions": 13852,
+        "clicks": 157.0,
+        "revenue": 221.92
+      },
+      {
+        "campaign_name": "Women Summer In-isible",
+        "spend": 274.16,
+        "impressions": 59910,
+        "clicks": 581.0,
+        "revenue": 589.07
+      },
+      {
+        "campaign_name": "Women Summer Invisi-le",
+        "spend": 412.7,
+        "impressions": 270357,
+        "clicks": 3572.0,
+        "revenue": 4675.28
+      },
+      {
+        "campaign_name": "Women Summer Invisible",
+        "spend": 22805.4,
+        "impressions": 10846426,
+        "clicks": 110846.0,
+        "revenue": 78234.92
+      },
+      {
+        "campaign_name": "Women it & Lift",
+        "spend": 315.62,
+        "impressions": 208624,
+        "clicks": 2988.0,
+        "revenue": 1757.47
+      },
+      {
+        "campaign_name": "Women | Stu io Sports",
+        "spend": 1047.07,
+        "impressions": 487391,
+        "clicks": 4529.0,
+        "revenue": 8875.82
+      },
+      {
+        "campaign_name": "Women | Stu-io Sports",
+        "spend": 287.58,
+        "impressions": 289718,
+        "clicks": 4454.0,
+        "revenue": 7125.96
+      },
+      {
+        "campaign_name": "Women | Studi Sports",
+        "spend": 308.67,
+        "impressions": 94330,
+        "clicks": 1149.0,
+        "revenue": 1718.52
+      },
+      {
+        "campaign_name": "Women | Studio  ports",
+        "spend": 467.77,
+        "impressions": 46734,
+        "clicks": 608.0,
+        "revenue": 984.14
+      },
+      {
+        "campaign_name": "Women | Studio Sp rts",
+        "spend": 973.58,
+        "impressions": 96140,
+        "clicks": 942.0,
+        "revenue": 990.33
+      },
+      {
+        "campaign_name": "Women | Studio Spo-ts",
+        "spend": 904.28,
+        "impressions": 220998,
+        "clicks": 2091.0,
+        "revenue": 3181.01
+      },
+      {
+        "campaign_name": "Women | Studio Spors",
+        "spend": 140.0,
+        "impressions": 84053,
+        "clicks": 1086.0,
+        "revenue": 2280.97
+      },
+      {
+        "campaign_name": "Women | Studio Sports",
+        "spend": 63025.87,
+        "impressions": 39118500,
+        "clicks": 426174.0,
+        "revenue": 611040.13
+      },
+      {
+        "campaign_name": "Women | tudio Sports",
+        "spend": 250.76,
+        "impressions": 355351,
+        "clicks": 4027.0,
+        "revenue": 4307.87
+      },
+      {
+        "campaign_name": "Women-Stud o Sports",
+        "spend": 503.67,
+        "impressions": 505640,
+        "clicks": 7066.0,
+        "revenue": 10901.61
+      },
+      {
+        "campaign_name": "Women-Studio -ports",
+        "spend": 747.13,
+        "impressions": 298747,
+        "clicks": 2691.0,
+        "revenue": 4954.96
+      },
+      {
+        "campaign_name": "Women-Studio S orts",
+        "spend": 926.34,
+        "impressions": 270653,
+        "clicks": 1774.0,
+        "revenue": 2420.18
+      },
+      {
+        "campaign_name": "Women-Studio Spo-ts",
+        "spend": 135.29,
+        "impressions": 268566,
+        "clicks": 0.0,
+        "revenue": 2593.64
+      },
+      {
+        "campaign_name": "Women-Studio Spors",
+        "spend": 284.19,
+        "impressions": 400379,
+        "clicks": 6308.0,
+        "revenue": 6224.56
+      },
+      {
+        "campaign_name": "Women-Studio Sports",
+        "spend": 30770.07,
+        "impressions": 15956778,
+        "clicks": 171802.0,
+        "revenue": 246368.54
+      },
+      {
+        "campaign_name": "Women-Studio Spots",
+        "spend": 181.76,
+        "impressions": 103818,
+        "clicks": 1916.0,
+        "revenue": 5151.18
+      },
+      {
+        "campaign_name": "Women-Studio-Sports",
+        "spend": 44.25,
+        "impressions": 144211,
+        "clicks": 1280.0,
+        "revenue": 1817.39
+      },
+      {
+        "campaign_name": "WomenCotton Classics",
+        "spend": 146.48,
+        "impressions": 83855,
+        "clicks": 796.0,
+        "revenue": 1208.26
+      },
+      {
+        "campaign_name": "WomenSeamless Everyday",
+        "spend": 506.72,
+        "impressions": 438130,
+        "clicks": 4803.0,
+        "revenue": 5269.39
+      },
+      {
+        "campaign_name": "Women_-it_&_Lift",
+        "spend": 674.61,
+        "impressions": 56686,
+        "clicks": 779.0,
+        "revenue": 447.51
+      },
+      {
+        "campaign_name": "Women_Fit_&_Lift",
+        "spend": 25127.18,
+        "impressions": 12714558,
+        "clicks": 210776.0,
+        "revenue": 94397.11
+      },
+      {
+        "campaign_name": "Women_|-Studio_Sports",
+        "spend": 376.82,
+        "impressions": 155276,
+        "clicks": 1502.0,
+        "revenue": 2374.48
+      },
+      {
+        "campaign_name": "Women_|_Studio_ ports",
+        "spend": 180.61,
+        "impressions": 237045,
+        "clicks": 2674.0,
+        "revenue": 4115.09
+      },
+      {
+        "campaign_name": "Women_|_Studio_Spo ts",
+        "spend": 241.28,
+        "impressions": 409919,
+        "clicks": 5621.0,
+        "revenue": 3860.86
+      },
+      {
+        "campaign_name": "Women_|_Studio_Sports",
+        "spend": 32818.76,
+        "impressions": 16213654,
+        "clicks": 180984.0,
+        "revenue": 227172.15
+      },
+      {
+        "campaign_name": "en comfortmax launch",
+        "spend": 272.53,
+        "impressions": 34301,
+        "clicks": 552.0,
+        "revenue": 212.84
+      },
+      {
+        "campaign_name": "en_ComfortMax_Launch",
+        "spend": 590.29,
+        "impressions": 233920,
+        "clicks": 5067.0,
+        "revenue": 5619.6
+      },
+      {
+        "campaign_name": "m n | athleisure cooling",
+        "spend": 1208.59,
+        "impressions": 694422,
+        "clicks": 11074.0,
+        "revenue": 12732.1
+      },
+      {
+        "campaign_name": "me bold colors drop",
+        "spend": 422.88,
+        "impressions": 405401,
+        "clicks": 3710.0,
+        "revenue": 793.27
+      },
+      {
+        "campaign_name": "men bld colors drop",
+        "spend": 317.99,
+        "impressions": 150277,
+        "clicks": 1305.0,
+        "revenue": 564.94
+      },
+      {
+        "campaign_name": "men bo-d colors drop",
+        "spend": 398.77,
+        "impressions": 334273,
+        "clicks": 3706.0,
+        "revenue": 1108.57
+      },
+      {
+        "campaign_name": "men bold clors drop",
+        "spend": 908.76,
+        "impressions": 297961,
+        "clicks": 3547.0,
+        "revenue": 1860.51
+      },
+      {
+        "campaign_name": "men bold colors drop",
+        "spend": 26847.95,
+        "impressions": 15676184,
+        "clicks": 152074.0,
+        "revenue": 48778.32
+      },
+      {
+        "campaign_name": "men co fortmax launch",
+        "spend": 825.98,
+        "impressions": 300700,
+        "clicks": 4489.0,
+        "revenue": 2264.44
+      },
+      {
+        "campaign_name": "men comfor-max launch",
+        "spend": 0.0,
+        "impressions": 324920,
+        "clicks": 4841.0,
+        "revenue": 2999.73
+      },
+      {
+        "campaign_name": "men comfortmax launch",
+        "spend": 21402.95,
+        "impressions": 11419812,
+        "clicks": 177569.0,
+        "revenue": 142365.82
+      },
+      {
+        "campaign_name": "men comfotmax launch",
+        "spend": 567.87,
+        "impressions": 289079,
+        "clicks": 5329.0,
+        "revenue": 4295.47
+      },
+      {
+        "campaign_name": "men omfortmax launch",
+        "spend": 377.81,
+        "impressions": 502373,
+        "clicks": 11051.0,
+        "revenue": 7214.13
+      },
+      {
+        "campaign_name": "men premium modal",
+        "spend": 20453.72,
+        "impressions": 12250365,
+        "clicks": 134460.0,
+        "revenue": 115568.26
+      },
+      {
+        "campaign_name": "men s gnature soft",
+        "spend": 115.14,
+        "impressions": 33799,
+        "clicks": 508.0,
+        "revenue": 123.39
+      },
+      {
+        "campaign_name": "men sig ature soft",
+        "spend": 609.56,
+        "impressions": 109203,
+        "clicks": 1415.0,
+        "revenue": 148.76
+      },
+      {
+        "campaign_name": "men signa ure soft",
+        "spend": 660.94,
+        "impressions": 379431,
+        "clicks": 5509.0,
+        "revenue": 1613.41
+      },
+      {
+        "campaign_name": "men signature soft",
+        "spend": 22897.31,
+        "impressions": 16202316,
+        "clicks": 233171.0,
+        "revenue": 46457.56
+      },
+      {
+        "campaign_name": "men | athleisure cooling",
+        "spend": 30672.33,
+        "impressions": 18115832,
+        "clicks": 357267.0,
+        "revenue": 368830.14
+      },
+      {
+        "campaign_name": "men | athlisure cooling",
+        "spend": 0.0,
+        "impressions": 228119,
+        "clicks": 4168.0,
+        "revenue": 4714.6
+      },
+      {
+        "campaign_name": "mn | athleisure cooling",
+        "spend": 487.27,
+        "impressions": 334200,
+        "clicks": 9798.0,
+        "revenue": 5654.74
+      },
+      {
+        "campaign_name": "omen Summer Invisible",
+        "spend": 354.82,
+        "impressions": 440467,
+        "clicks": 5223.0,
+        "revenue": 1986.93
+      },
+      {
+        "campaign_name": "omen | Studio Sports",
+        "spend": 525.95,
+        "impressions": 289232,
+        "clicks": 3985.0,
+        "revenue": 0.0
+      },
+      {
+        "campaign_name": "w men cotton classics",
+        "spend": 426.71,
+        "impressions": 48688,
+        "clicks": 427.0,
+        "revenue": 371.39
+      },
+      {
+        "campaign_name": "w men fit & lift",
+        "spend": 561.52,
+        "impressions": 427255,
+        "clicks": 9052.0,
+        "revenue": 5579.93
+      },
+      {
+        "campaign_name": "w-men cotton classics",
+        "spend": 441.24,
+        "impressions": 494553,
+        "clicks": 4641.0,
+        "revenue": 4127.62
+      },
+      {
+        "campaign_name": "wo en fit & lift",
+        "spend": 979.89,
+        "impressions": 418057,
+        "clicks": 6933.0,
+        "revenue": 3606.06
+      },
+      {
+        "campaign_name": "wo-en seamless everyday",
+        "spend": 681.15,
+        "impressions": 352047,
+        "clicks": 3398.0,
+        "revenue": 3226.58
+      },
+      {
+        "campaign_name": "woen  Summer  Invisible",
+        "spend": 719.74,
+        "impressions": 513788,
+        "clicks": 8190.0,
+        "revenue": 3238.58
+      },
+      {
+        "campaign_name": "woen Summer Invisible",
+        "spend": 137.63,
+        "impressions": 162427,
+        "clicks": 1922.0,
+        "revenue": 2465.89
+      },
+      {
+        "campaign_name": "wom-n_Summer_Invisible",
+        "spend": 742.6,
+        "impressions": 407485,
+        "clicks": 4985.0,
+        "revenue": 4587.79
+      },
+      {
+        "campaign_name": "wome  Summer Invisible",
+        "spend": 774.25,
+        "impressions": 353353,
+        "clicks": 4132.0,
+        "revenue": 4697.43
+      },
+      {
+        "campaign_name": "women  -ummer  Invisible",
+        "spend": 737.89,
+        "impressions": 319543,
+        "clicks": 4890.0,
+        "revenue": 3870.36
+      },
+      {
+        "campaign_name": "women  Summ r  Invisible",
+        "spend": 613.95,
+        "impressions": 176180,
+        "clicks": 1519.0,
+        "revenue": 944.28
+      },
+      {
+        "campaign_name": "women  Summer  -nvisible",
+        "spend": 349.78,
+        "impressions": 241278,
+        "clicks": 4304.0,
+        "revenue": 5506.14
+      },
+      {
+        "campaign_name": "women  Summer  Invi ible",
+        "spend": 255.58,
+        "impressions": 352330,
+        "clicks": 3310.0,
+        "revenue": 3466.29
+      },
+      {
+        "campaign_name": "women  Summer  Invisib e",
+        "spend": 544.2,
+        "impressions": 388737,
+        "clicks": 3878.0,
+        "revenue": 4776.37
+      },
+      {
+        "campaign_name": "women  Summer  Invisible",
+        "spend": 24636.15,
+        "impressions": 14580097,
+        "clicks": 154447.0,
+        "revenue": 143648.13
+      },
+      {
+        "campaign_name": "women Su mer Invisible",
+        "spend": 168.94,
+        "impressions": 449572,
+        "clicks": 3545.0,
+        "revenue": 4121.18
+      },
+      {
+        "campaign_name": "women Summ-r Invisible",
+        "spend": 516.72,
+        "impressions": 483287,
+        "clicks": 5283.0,
+        "revenue": 2712.2
+      },
+      {
+        "campaign_name": "women Summer  nvisible",
+        "spend": 1346.62,
+        "impressions": 390046,
+        "clicks": 5187.0,
+        "revenue": 4028.09
+      },
+      {
+        "campaign_name": "women Summer In isible",
+        "spend": 563.04,
+        "impressions": 36288,
+        "clicks": 469.0,
+        "revenue": 187.21
+      },
+      {
+        "campaign_name": "women Summer In-isible",
+        "spend": 122.63,
+        "impressions": 294900,
+        "clicks": 2757.0,
+        "revenue": 2981.7
+      },
+      {
+        "campaign_name": "women Summer Inv-sible",
+        "spend": 323.0,
+        "impressions": 35102,
+        "clicks": 407.0,
+        "revenue": 0.0
+      },
+      {
+        "campaign_name": "women Summer Invi-ible",
+        "spend": 751.71,
+        "impressions": 44472,
+        "clicks": 535.0,
+        "revenue": 498.99
+      },
+      {
+        "campaign_name": "women Summer Invisble",
+        "spend": 703.95,
+        "impressions": 105538,
+        "clicks": 943.0,
+        "revenue": 1019.23
+      },
+      {
+        "campaign_name": "women Summer Invisi-le",
+        "spend": 299.45,
+        "impressions": 478776,
+        "clicks": 4277.0,
+        "revenue": 3850.31
+      },
+      {
+        "campaign_name": "women Summer Invisible",
+        "spend": 74752.86,
+        "impressions": 44545533,
+        "clicks": 472714.0,
+        "revenue": 378346.35
+      },
+      {
+        "campaign_name": "women c-tton classics",
+        "spend": 413.54,
+        "impressions": 112581,
+        "clicks": 937.0,
+        "revenue": 1257.44
+      },
+      {
+        "campaign_name": "women co ton classics",
+        "spend": 638.73,
+        "impressions": 87612,
+        "clicks": 981.0,
+        "revenue": 1779.9499999999998
+      },
+      {
+        "campaign_name": "women cott n classics",
+        "spend": 286.42,
+        "impressions": 311417,
+        "clicks": 2898.0,
+        "revenue": 4620.47
+      },
+      {
+        "campaign_name": "women cotton clasics",
+        "spend": 734.3,
+        "impressions": 102919,
+        "clicks": 1066.0,
+        "revenue": 902.61
+      },
+      {
+        "campaign_name": "women cotton classics",
+        "spend": 25073.68,
+        "impressions": 14458086,
+        "clicks": 137383.0,
+        "revenue": 209798.46
+      },
+      {
+        "campaign_name": "women fit & ift",
+        "spend": 1140.82,
+        "impressions": 218732,
+        "clicks": 3720.0,
+        "revenue": 2045.55
+      },
+      {
+        "campaign_name": "women fit & li t",
+        "spend": 0.0,
+        "impressions": 258145,
+        "clicks": 2011.0,
+        "revenue": 788.83
+      },
+      {
+        "campaign_name": "women fit & lift",
+        "spend": 24434.25,
+        "impressions": 15473143,
+        "clicks": 265007.0,
+        "revenue": 109932.37
+      },
+      {
+        "campaign_name": "women fit-& lift",
+        "spend": 360.98,
+        "impressions": 90440,
+        "clicks": 1442.0,
+        "revenue": 557.46
+      },
+      {
+        "campaign_name": "women s amless everyday",
+        "spend": 1335.58,
+        "impressions": 296400,
+        "clicks": 2894.0,
+        "revenue": 2437.1499999999996
+      },
+      {
+        "campaign_name": "women s-mmer invisible",
+        "spend": 712.73,
+        "impressions": 103973,
+        "clicks": 883.0,
+        "revenue": 944.89
+      },
+      {
+        "campaign_name": "women seam-ess everyday",
+        "spend": 81.48,
+        "impressions": 257800,
+        "clicks": 2365.0,
+        "revenue": 3154.27
+      },
+      {
+        "campaign_name": "women seamess everyday",
+        "spend": 360.69,
+        "impressions": 84675,
+        "clicks": 650.0,
+        "revenue": 827.53
+      },
+      {
+        "campaign_name": "women seaml-ss everyday",
+        "spend": 281.15,
+        "impressions": 32617,
+        "clicks": 345.0,
+        "revenue": 604.97
+      },
+      {
+        "campaign_name": "women seamless everday",
+        "spend": 1083.36,
+        "impressions": 267204,
+        "clicks": 2519.0,
+        "revenue": 2189.13
+      },
+      {
+        "campaign_name": "women seamless everyday",
+        "spend": 22807.11,
+        "impressions": 13755475,
+        "clicks": 109195.0,
+        "revenue": 120865.41
+      },
+      {
+        "campaign_name": "women seamless-everyday",
+        "spend": 286.52,
+        "impressions": 338861,
+        "clicks": 3031.0,
+        "revenue": 4743.39
+      },
+      {
+        "campaign_name": "women su-mer invisible",
+        "spend": 307.57,
+        "impressions": 287625,
+        "clicks": 1647.0,
+        "revenue": 0.0
+      },
+      {
+        "campaign_name": "women summe- invisible",
+        "spend": 252.85,
+        "impressions": 189138,
+        "clicks": 1673.0,
+        "revenue": 1372.57
+      },
+      {
+        "campaign_name": "women summer in isible",
+        "spend": 625.02,
+        "impressions": 127198,
+        "clicks": 1202.0,
+        "revenue": 653.48
+      },
+      {
+        "campaign_name": "women summer invisible",
+        "spend": 21698.93,
+        "impressions": 11149957,
+        "clicks": 118267.0,
+        "revenue": 97626.15
+      },
+      {
+        "campaign_name": "women | studio sp-rts",
+        "spend": 32.57,
+        "impressions": 119026,
+        "clicks": 1363.0,
+        "revenue": 2487.49
+      },
+      {
+        "campaign_name": "women | studio spo ts",
+        "spend": 592.85,
+        "impressions": 190126,
+        "clicks": 1170.0,
+        "revenue": 0.0
+      },
+      {
+        "campaign_name": "women | studio sports",
+        "spend": 27217.67,
+        "impressions": 16319951,
+        "clicks": 165625.0,
+        "revenue": 238813.45
+      },
+      {
+        "campaign_name": "women | studio sprts",
+        "spend": 1185.21,
+        "impressions": 138828,
+        "clicks": 1905.0,
+        "revenue": 1468.43
+      },
+      {
+        "campaign_name": "women-| studio sports",
+        "spend": 740.52,
+        "impressions": 154939,
+        "clicks": 2510.0,
+        "revenue": 3689.11
+      },
+      {
+        "campaign_name": "women_Summe _Invisible",
+        "spend": 1026.3,
+        "impressions": 411098,
+        "clicks": 3155.0,
+        "revenue": 2471.14
+      },
+      {
+        "campaign_name": "women_Summer_Inisible",
+        "spend": 471.28,
+        "impressions": 32574,
+        "clicks": 311.0,
+        "revenue": 251.79
+      },
+      {
+        "campaign_name": "women_Summer_Invisi-le",
+        "spend": 431.95,
+        "impressions": 40462,
+        "clicks": 349.0,
+        "revenue": 329.68
+      },
+      {
+        "campaign_name": "women_Summer_Invisible",
+        "spend": 26526.920000000002,
+        "impressions": 14659080,
+        "clicks": 161050.0,
+        "revenue": 127373.81
+      },
+      {
+        "campaign_name": "womn  Summer  Invisible",
+        "spend": 327.93,
+        "impressions": 109918,
+        "clicks": 1370.0,
+        "revenue": 1000.56
+      },
+      {
+        "campaign_name": "womn cotton classics",
+        "spend": 387.23,
+        "impressions": 237466,
+        "clicks": 1876.0,
+        "revenue": 2644.89
+      }
+    ],
+    "raw_preview": [
+      {
+        "campaign_name": "Men ComfortMax Launch",
+        "adset_name": "Adset-1 Retarget",
+        "date": "2025-01-01 00:00:00",
+        "spend": 640.09,
+        "impressions": 235597,
+        "clicks": 4313.0,
+        "ctr": 0.0183,
+        "purchases": 80,
+        "revenue": 1514.28,
+        "roas": 2.37,
+        "creative_type": "Image",
+        "creative_message": "Breathable organic cotton that moves with you — limited offer on men briefs.",
+        "audience_type": "Broad",
+        "platform": "Facebook",
+        "country": "US"
+      },
+      {
+        "campaign_name": "Women Cotton Classics",
+        "adset_name": "Adset-3 Broad",
+        "date": "2025-01-01 00:00:00",
+        "spend": 49.24,
+        "impressions": 409676,
+        "clicks": 3924.0,
+        "ctr": 0.0096,
+        "purchases": 111,
+        "revenue": 4212.41,
+        "roas": 85.55,
+        "creative_type": "Image",
+        "creative_message": "Wire‑free ease, cloud‑soft cups — women panties that fits right.",
+        "audience_type": "Retargeting",
+        "platform": "Instagram",
+        "country": "UK"
+      },
+      {
+        "campaign_name": "MEN | ATHLEISURE COOLING",
+        "adset_name": "Adset-1 Retarget",
+        "date": "2025-01-01 00:00:00",
+        "spend": 873.18,
+        "impressions": 311936,
+        "clicks": 7661.0,
+        "ctr": 0.0246,
+        "purchases": 205,
+        "revenue": 7579.66,
+        "roas": 8.68,
+        "creative_type": "Video",
+        "creative_message": "Cooling mesh panels for workouts — men boxers you’ll actually love.",
+        "audience_type": "Lookalike",
+        "platform": "Facebook",
+        "country": "US"
+      },
+      {
+        "campaign_name": "WOMEN Cotton Classics",
+        "adset_name": "Adset-4 LAL2",
+        "date": "2025-01-01 00:00:00",
+        "spend": 418.09,
+        "impressions": 497326,
+        "clicks": 7011.0,
+        "ctr": 0.0141,
+        "purchases": 218,
+        "revenue": 5594.16,
+        "roas": 13.38,
+        "creative_type": "UGC",
+        "creative_message": "Hot & comfy: women wire‑free bras now 20% off — feel the difference.",
+        "audience_type": "Broad",
+        "platform": "Instagram",
+        "country": "US"
+      },
+      {
+        "campaign_name": "WOMEN SEAMLESS EVERYDAY",
+        "adset_name": "Adset-5 LAL1",
+        "date": "2025-01-01 00:00:00",
+        "spend": 326.97,
+        "impressions": 100791,
+        "clicks": 1006.0,
+        "ctr": 0.01,
+        "purchases": 30,
+        "revenue": 1402.43,
+        "roas": 4.29,
+        "creative_type": "Image",
+        "creative_message": "Seamless confidence for every day — new women wire‑free bras.",
+        "audience_type": "Broad",
+        "platform": "Facebook",
+        "country": "US"
+      },
+      {
+        "campaign_name": "WOMEN  Cotton  Classics",
+        "adset_name": "Adset-5 ATC",
+        "date": "2025-01-01 00:00:00",
+        "spend": 185.01,
+        "impressions": 320386,
+        "clicks": 0.0,
+        "ctr": 0.0119,
+        "purchases": 147,
+        "revenue": 3511.48,
+        "roas": 18.98,
+        "creative_type": "Image",
+        "creative_message": "Stretch that snaps back — durable women panties.",
+        "audience_type": "Broad",
+        "platform": "Instagram",
+        "country": "UK"
+      },
+      {
+        "campaign_name": "WOMEN_Seamless_Everyday",
+        "adset_name": "Adset-4 WC",
+        "date": "2025-01-01 00:00:00",
+        "spend": 207.72,
+        "impressions": 242611,
+        "clicks": 1788.0,
+        "ctr": 0.0074,
+        "purchases": 36,
+        "revenue": 1762.7,
+        "roas": 8.49,
+        "creative_type": "Video",
+        "creative_message": "Doctors recommend breathable microfiber — meet our women panties.",
+        "audience_type": "Broad",
+        "platform": "Instagram",
+        "country": "US"
+      },
+      {
+        "campaign_name": "Men_Premium_Modal",
+        "adset_name": "Adset-1 Retarget",
+        "date": "2025-01-01 00:00:00",
+        "spend": 443.34,
+        "impressions": 186455,
+        "clicks": 1952.0,
+        "ctr": 0.0105,
+        "purchases": 41,
+        "revenue": 971.26,
+        "roas": 2.19,
+        "creative_type": "Video",
+        "creative_message": "Summer‑ready essentials — sweat‑wicking men trunks.",
+        "audience_type": "Retargeting",
+        "platform": "Instagram",
+        "country": "UK"
+      },
+      {
+        "campaign_name": "Men  Premium  Modal",
+        "adset_name": "Adset-2 Retarget",
+        "date": "2025-01-01 00:00:00",
+        "spend": 142.72,
+        "impressions": 365245,
+        "clicks": 4869.0,
+        "ctr": 0.0133,
+        "purchases": 159,
+        "revenue": 4169.59,
+        "roas": 29.22,
+        "creative_type": "Image",
+        "creative_message": "Stretch that snaps back — durable men briefs.",
+        "audience_type": "Lookalike",
+        "platform": "Facebook",
+        "country": "US"
+      },
+      {
+        "campaign_name": "women seamless everyday",
+        "adset_name": "Adset-3 Broad",
+        "date": "2025-01-01 00:00:00",
+        "spend": 1003.07,
+        "impressions": 456369,
+        "clicks": 3031.0,
+        "ctr": 0.0066,
+        "purchases": 96,
+        "revenue": 3038.2,
+        "roas": 3.03,
+        "creative_type": "Video",
+        "creative_message": "Confidence starts inside — elevate with women panties.",
+        "audience_type": "Lookalike",
+        "platform": "Instagram",
+        "country": "UK"
+      }
+    ]
+  },
+  "hypotheses": [
+    {
+      "hypothesis": "Certain campaigns show lower CTR vs portfolio mean (possible creative underperformance)",
+      "reasoning": "If campaign CTR is significantly below portfolio average, creatives or targeting may underperform",
+      "expected_signals": [
+        "campaign ctr << portfolio ctr"
+      ],
+      "evidence_campaigns": [
+        " OMEN  Cotton  Classics",
+        " OMEN COTTON CLASSICS",
+        "-omen-Studio Sports",
+        "M-n Bold Colors Drop",
+        "MEN  Signture  Soft",
+        "MEN B LD COLORS DROP",
+        "MEN BLD COLORS DROP",
+        "MEN BOL COLORS DROP",
+        "MEN BOLD  OLORS DROP",
+        "MEN BOLD COL RS DROP",
+        "MEN BOLD COLORS DROP",
+        "MEN COMFORTMA LAUNCH",
+        "MEN PREMIUM MOD-L",
+        "MEN Sinature Soft",
+        "Me   Premium  Modal",
+        "Me  Premium Modal",
+        "Men  Bold  Colors  Drop",
+        "Men  Bold  Coors  Drop",
+        "Men  old  Colors  Drop",
+        "Men  remium Modal",
+        "Men -old Colors Drop",
+        "Men B-ld Colors Drop",
+        "Men Bol Colors Drop",
+        "Men Bold -olors Drop",
+        "Men Bold Col-rs Drop",
+        "Men Bold Colors Dr p",
+        "Men Bold Colors Drop",
+        "Men BoldColors Drop",
+        "Men Prem um Modal",
+        "Men Premiu- Modal",
+        "Men Premium -odal",
+        "Men Premium M-dal",
+        "Men Premium Mod-l",
+        "Men remium Modal",
+        "Men- Premium  Modal",
+        "Men-Premium Modal",
+        "Men_Bold_Colors_Drop",
+        "W MEN Cotton Classics",
+        "W men Summer Invisible",
+        "WMEN Seamless Everyday",
+        "WOEN  Cotton  Classics",
+        "WOEN FIT & LIFT",
+        "WOMEN  -eamless  Everyday",
+        "WOMEN  Seamles   Everyday",
+        "WOMEN  Seamless  Everyday",
+        "WOMEN COTTON CLASSIS",
+        "WOMEN COTTON LASSICS",
+        "WOMEN Cot-on Classics",
+        "WOMEN SEAM ESS EVERYDAY",
+        "WOMEN SEAMLESS EV RYDAY",
+        "WOMEN SEAMLESS EVE YDAY",
+        "WOMEN SEAMLESS EVERYDAY",
+        "WOMEN Seamless Eeryday",
+        "WOMEN Seamless Everyday",
+        "WOMEN Seamless Everydy",
+        "WOMEN Semless Everyday",
+        "WOMEN eamless Everyday",
+        "WOMEN | SUDIO SPORTS",
+        "WOMENSeamless Everyday",
+        "WOMEN_Cot-on_Classics",
+        "WOMEN_Cotton_Classics",
+        "WOMEN_Seamless_Ever-day",
+        "WOMEN_Seamless_Everyday",
+        "WOMN_Cotton_Classics",
+        "Wmen | Studio Sports",
+        "Women  |  Studio Sports",
+        "Women C-tton Classics",
+        "Women Co-ton Classics",
+        "Women Cottn Classics",
+        "Women Cotton Classics",
+        "Women Cotton lassics",
+        "Women Fit  Lift",
+        "Women Seamless Everyday",
+        "Women Summer In-isible",
+        "Women Summer Invisible",
+        "Women | Stu io Sports",
+        "Women | Studio Sp rts",
+        "Women | Studio Spo-ts",
+        "Women-Studio -ports",
+        "Women-Studio S orts",
+        "Women-Studio Spo-ts",
+        "Women-Studio-Sports",
+        "WomenCotton Classics",
+        "Women_|-Studio_Sports",
+        "me bold colors drop",
+        "men bld colors drop",
+        "men bold colors drop",
+        "w men cotton classics",
+        "w-men cotton classics",
+        "wo-en seamless everyday",
+        "women  Summ r  Invisible",
+        "women  Summer  Invi ible",
+        "women  Summer  Invisib e",
+        "women Su mer Invisible",
+        "women Summer In-isible",
+        "women Summer Invisble",
+        "women Summer Invisi-le",
+        "women c-tton classics",
+        "women cott n classics",
+        "women cotton clasics",
+        "women cotton classics",
+        "women fit & li t",
+        "women s amless everyday",
+        "women s-mmer invisible",
+        "women seam-ess everyday",
+        "women seamess everyday",
+        "women seamless everday",
+        "women seamless everyday",
+        "women seamless-everyday",
+        "women su-mer invisible",
+        "women summe- invisible",
+        "women summer in isible",
+        "women | studio spo ts",
+        "women_Summe _Invisible",
+        "women_Summer_Inisible",
+        "women_Summer_Invisi-le",
+        "womn cotton classics"
+      ]
+    }
+  ],
+  "evaluations": [
+    {
+      "hypothesis": "Certain campaigns show lower CTR vs portfolio mean (possible creative underperformance)",
+      "score": 0.75,
+      "notes": [
+        "Portfolio mean CTR: 0.0131, threshold: 0.0105"
+      ],
+      "details": {
+        "hypothesis": "Certain campaigns show lower CTR vs portfolio mean (possible creative underperformance)",
+        "reasoning": "If campaign CTR is significantly below portfolio average, creatives or targeting may underperform",
+        "expected_signals": [
+          "campaign ctr << portfolio ctr"
+        ],
+        "evidence_campaigns": [
+          " OMEN  Cotton  Classics",
+          " OMEN COTTON CLASSICS",
+          "-omen-Studio Sports",
+          "M-n Bold Colors Drop",
+          "MEN  Signture  Soft",
+          "MEN B LD COLORS DROP",
+          "MEN BLD COLORS DROP",
+          "MEN BOL COLORS DROP",
+          "MEN BOLD  OLORS DROP",
+          "MEN BOLD COL RS DROP",
+          "MEN BOLD COLORS DROP",
+          "MEN COMFORTMA LAUNCH",
+          "MEN PREMIUM MOD-L",
+          "MEN Sinature Soft",
+          "Me   Premium  Modal",
+          "Me  Premium Modal",
+          "Men  Bold  Colors  Drop",
+          "Men  Bold  Coors  Drop",
+          "Men  old  Colors  Drop",
+          "Men  remium Modal",
+          "Men -old Colors Drop",
+          "Men B-ld Colors Drop",
+          "Men Bol Colors Drop",
+          "Men Bold -olors Drop",
+          "Men Bold Col-rs Drop",
+          "Men Bold Colors Dr p",
+          "Men Bold Colors Drop",
+          "Men BoldColors Drop",
+          "Men Prem um Modal",
+          "Men Premiu- Modal",
+          "Men Premium -odal",
+          "Men Premium M-dal",
+          "Men Premium Mod-l",
+          "Men remium Modal",
+          "Men- Premium  Modal",
+          "Men-Premium Modal",
+          "Men_Bold_Colors_Drop",
+          "W MEN Cotton Classics",
+          "W men Summer Invisible",
+          "WMEN Seamless Everyday",
+          "WOEN  Cotton  Classics",
+          "WOEN FIT & LIFT",
+          "WOMEN  -eamless  Everyday",
+          "WOMEN  Seamles   Everyday",
+          "WOMEN  Seamless  Everyday",
+          "WOMEN COTTON CLASSIS",
+          "WOMEN COTTON LASSICS",
+          "WOMEN Cot-on Classics",
+          "WOMEN SEAM ESS EVERYDAY",
+          "WOMEN SEAMLESS EV RYDAY",
+          "WOMEN SEAMLESS EVE YDAY",
+          "WOMEN SEAMLESS EVERYDAY",
+          "WOMEN Seamless Eeryday",
+          "WOMEN Seamless Everyday",
+          "WOMEN Seamless Everydy",
+          "WOMEN Semless Everyday",
+          "WOMEN eamless Everyday",
+          "WOMEN | SUDIO SPORTS",
+          "WOMENSeamless Everyday",
+          "WOMEN_Cot-on_Classics",
+          "WOMEN_Cotton_Classics",
+          "WOMEN_Seamless_Ever-day",
+          "WOMEN_Seamless_Everyday",
+          "WOMN_Cotton_Classics",
+          "Wmen | Studio Sports",
+          "Women  |  Studio Sports",
+          "Women C-tton Classics",
+          "Women Co-ton Classics",
+          "Women Cottn Classics",
+          "Women Cotton Classics",
+          "Women Cotton lassics",
+          "Women Fit  Lift",
+          "Women Seamless Everyday",
+          "Women Summer In-isible",
+          "Women Summer Invisible",
+          "Women | Stu io Sports",
+          "Women | Studio Sp rts",
+          "Women | Studio Spo-ts",
+          "Women-Studio -ports",
+          "Women-Studio S orts",
+          "Women-Studio Spo-ts",
+          "Women-Studio-Sports",
+          "WomenCotton Classics",
+          "Women_|-Studio_Sports",
+          "me bold colors drop",
+          "men bld colors drop",
+          "men bold colors drop",
+          "w men cotton classics",
+          "w-men cotton classics",
+          "wo-en seamless everyday",
+          "women  Summ r  Invisible",
+          "women  Summer  Invi ible",
+          "women  Summer  Invisib e",
+          "women Su mer Invisible",
+          "women Summer In-isible",
+          "women Summer Invisble",
+          "women Summer Invisi-le",
+          "women c-tton classics",
+          "women cott n classics",
+          "women cotton clasics",
+          "women cotton classics",
+          "women fit & li t",
+          "women s amless everyday",
+          "women s-mmer invisible",
+          "women seam-ess everyday",
+          "women seamess everyday",
+          "women seamless everday",
+          "women seamless everyday",
+          "women seamless-everyday",
+          "women su-mer invisible",
+          "women summe- invisible",
+          "women summer in isible",
+          "women | studio spo ts",
+          "women_Summe _Invisible",
+          "women_Summer_Inisible",
+          "women_Summer_Invisi-le",
+          "womn cotton classics"
+        ]
+      }
+    }
+  ]
+}

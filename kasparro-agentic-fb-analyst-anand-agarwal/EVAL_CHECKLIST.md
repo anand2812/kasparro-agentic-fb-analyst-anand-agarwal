@@ -1,0 +1,7 @@
+- Repo name format is correct
+- README has quick start + exact commands
+- Config exists
+- Agents separated
+- Prompts stored as files
+- reports/: report.md, insights.json, creatives.json present
+- logs/ evidence present

@@ -1,0 +1,1 @@
+Evaluator: Given a hypothesis and the dataset summary, compute simple quantitative checks (directional checks, effect size) and produce a confidence metric (0-1) and evidence notes.
